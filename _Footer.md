@@ -1,1 +1,1 @@
-The custom footer.
+* フッターです。
